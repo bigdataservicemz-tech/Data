@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BIG DATA SERVICE, SA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#020617;
+color:white;
+overflow-x:hidden;
+scroll-behavior:smooth;
+}
+
+/* PARTICLES */
+#particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 70px;
+position:fixed;
+width:100%;
+background:rgba(2,6,23,0.7);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+nav a{
+margin-left:35px;
+text-decoration:none;
+color:#cbd5f5;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{color:#38bdf8;}
+
+/* LOGO */
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:700;
+color:#38bdf8;
+font-size:22px;
+}
+
+.logo img{
+width:50px;
+height:50px;
+object-fit:contain;
+animation:logoFloat 3s ease-in-out infinite;
+transition:0.3s;
+}
+
+.logo img:hover{
+transform:scale(1.15) rotate(5deg);
+filter:drop-shadow(0 0 10px #38bdf8);
+}
+
+@keyframes logoFloat{
+0%{transform:translateY(0);}
+50%{transform:translateY(-6px);}
+100%{transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+.logo{font-size:16px;}
+.logo img{width:38px;height:38px;animation:none;}
+.logo span{display:none;}
+nav{padding:15px 25px;}
+.hero h1{font-size:2.4rem;}
+.section{padding:70px 25px;}
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:120px 20px;
+animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+font-size:3.5rem;
+margin-bottom:20px;
+background:linear-gradient(90deg,#38bdf8,#0ea5e9);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+color:#94a3b8;
+font-size:1.2rem;
+max-width:700px;
+margin-bottom:40px;
+}
+
+.btn{
+background:linear-gradient(90deg,#0ea5e9,#38bdf8);
+padding:16px 40px;
+border-radius:12px;
+border:none;
+font-weight:600;
+cursor:pointer;
+color:#020617;
+transition:0.3s;
+}
+
+.btn:hover{transform:scale(1.05);}
+
+/* SECTION */
+.section{
+padding:100px 80px;
+animation:fadeUp 1s ease;
+}
+
+.section h2{
+font-size:2.5rem;
+margin-bottom:40px;
+color:#38bdf8;
+text-align:center;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(30,58,138,0.35);
+padding:30px;
+border-radius:16px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+background:rgba(30,58,138,0.6);
+}
+
+/* GALERIA */
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.gallery-card{
+position:relative;
+border-radius:16px;
+overflow:hidden;
+}
+
+.gallery-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.6s;
+}
+
+.gallery-card:hover img{
+transform:scale(1.15);
+}
+
+/* TECH */
+.tech{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+/* CONTACT */
+.contact{text-align:center;}
+.contact p{margin:8px 0;color:#cbd5f5;}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:16px;
+border-radius:50%;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav>
+<div class="logo">
+<img src="logobidata.png" alt="Logo">
+<span>BIG DATA SERVICE</span>
+</div>
+
+<div>
+<a href="#sobre">Sobre nós</a>
+<a href="#servicos">Serviços</a>
+<a href="#tecnologia">Tecnologias</a>
+<a href="#contacto">Contactos</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Transformamos Dados em Decisões Inteligentes</h1>
+<p>Soluções avançadas em ciência de dados, estatística e inteligência analítica.</p>
+
+<button class="btn" onclick="window.open('https://wa.me/258849570779')">
+Falar com especialista no WhatsApp
+</button>
+</section>
+
+<section class="section" id="sobre">
+<h2>Sobre Nós</h2>
+
+<p>
+A BIG DATA SERVICE, SA é uma empresa especializada em ciência de dados e análise estatística dedicada a transformar dados em conhecimento estratégico para tomada de decisão.
+</p>
+
+<p>
+Fundada em 2017 por <strong>Basílio Cumbane</strong>, apoiamos instituições, investigadores e estudantes em todas as fases da pesquisa científica.
+</p>
+
+<div class="gallery-grid">
+<div class="gallery-card"><img src="imagem1.png"></div>
+<div class="gallery-card"><img src="imagem2.png"></div>
+<div class="gallery-card"><img src="imagem3.png"></div>
+</div>
+
+</section>
+
+<section class="section" id="servicos">
+<h2>Serviços</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Estudantes</h3>
+<p>Apoio na elaboração do Projecto de Pesquisa; Metodologia, análise de dados e monografia.</p>
+</div>
+
+<div class="card">
+<h3>Investigadores</h3>
+<p>Apoio no desenho do Protocolo, análise estatística e publicação científica.</p>
+</div>
+
+<div class="card">
+<h3>Instituições</h3>
+<p>Dashboards e análise de informação estratégica.</p>
+</div>
+</div>
+
+</section>
+
+<section class="section contact" id="contacto">
+<h2>Contacto</h2>
+<p>📞 +258 84 957 0779; +258 84 601 8537</p>
+<p>📧 bigdataservice.mz@gmail.com</p>
+<p>📍 Maputo, Moçambique</p>
+</section>
+
+<footer style="text-align:center;padding:40px;color:#64748b;">
+© 2026 BIG DATA SERVICE, SA
+</footer>
+
+<a class="whatsapp" href="https://wa.me/258849570779">💬</a>
+
+<script>
+const canvas=document.getElementById("particles"), ctx=canvas.getContext("2d");
+canvas.width=window.innerWidth; canvas.height=window.innerHeight;
+
+let particles=[];
+for(let i=0;i<100;i++){
+particles.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*2});
+}
+
+function draw(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+particles.forEach(p=>{
+ctx.beginPath();
+ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+ctx.fillStyle="#38bdf8";
+ctx.fill();
+});
+requestAnimationFrame(draw);
+}
+draw();
+</script>
+
+</body>
+</html>
